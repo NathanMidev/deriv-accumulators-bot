@@ -1,0 +1,25 @@
+# Secrets & environment
+.env
+.env.local
+.env.*.local
+
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Runtime logs & trade data
+logs/
+data/
+*.log
+*.csv
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
